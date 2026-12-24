@@ -1,0 +1,13 @@
+{
+  "name": "zangetsu-extension-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Working Internet Archive Zangetsu providers plus reusable JS provider templates.",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "test": "node scripts/validate.js && node tests/archive-movies.test.js && node tests/archive-animation.test.js && node tests/template-anime.test.js && node tests/template-movie.test.js && node tests/template-novel.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

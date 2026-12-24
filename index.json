@@ -1,0 +1,24 @@
+{
+  "name": "Zangetsu Public-Domain Sources",
+  "description": "Working Internet Archive movie and animation sources for Zangetsu, plus reusable starter templates.",
+  "sources": [
+    {
+      "id": "archive-movies",
+      "name": "Archive.org Movies",
+      "version": "1.0.0",
+      "type": "movie",
+      "lang": "en",
+      "file": "providers/archive-movies.js",
+      "nsfw": false
+    },
+    {
+      "id": "archive-animation",
+      "name": "Archive.org Animation",
+      "version": "1.0.0",
+      "type": "anime",
+      "lang": "en",
+      "file": "providers/archive-animation.js",
+      "nsfw": false
+    }
+  ]
+}
