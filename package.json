@@ -1,6 +1,6 @@
 {
-  "name": "zangetsu-extension-template",
-  "version": "1.0.0",
+  "name": "zangetsu-exts-tanish-travolta",
+  "version": "1.0.1",
   "private": true,
   "description": "Working Internet Archive Zangetsu providers plus reusable JS provider templates.",
   "scripts": {
